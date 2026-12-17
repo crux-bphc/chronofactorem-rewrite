@@ -1,5 +1,6 @@
 import {
   AlertTriangle,
+  CalendarPlus,
   Check,
   Columns3,
   Copy,
@@ -35,6 +36,7 @@ import {
 } from "@/components/ui/tooltip";
 import { WarningsList } from "@/components/WarningsList";
 import { useTimetableState } from "@/context";
+import { downloadIcs } from "@/lib/ics";
 import { useFadingValue } from "@/lib/sectionPreview";
 import { useOrientation } from "@/lib/useOrientation";
 import { useTimetableActions } from "@/lib/useTimetableActions";
@@ -252,6 +254,41 @@ export function ExportButton({
       <TooltipTrigger asChild>{button}</TooltipTrigger>
       <TooltipContent>
         <p>Download timetable as image</p>
+      </TooltipContent>
+    </Tooltip>
+  );
+}
+
+export function CalendarExportButton({ layout }: { layout: Layout }) {
+  const {
+    state: { timetable, timetableDetailsSections },
+  } = useTimetableState();
+  if (timetable === undefined) return null;
+  const button = (
+    <Button
+      variant="secondary"
+      size={layout === "desktop" ? "sm" : "default"}
+      onClick={() =>
+        downloadIcs({
+          name: timetable.name,
+          timetableId: timetable.id,
+          sections: timetableDetailsSections,
+          examTimes: timetable.examTimes,
+        })
+      }
+    >
+      <span className="grid size-4 shrink-0 place-items-center">
+        <CalendarPlus aria-hidden="true" className="size-4" />
+      </span>
+      ICS
+    </Button>
+  );
+  if (layout === "phone") return button;
+  return (
+    <Tooltip>
+      <TooltipTrigger asChild>{button}</TooltipTrigger>
+      <TooltipContent>
+        <p>Download for Google Calendar, Apple Calendar or Outlook</p>
       </TooltipContent>
     </Tooltip>
   );
