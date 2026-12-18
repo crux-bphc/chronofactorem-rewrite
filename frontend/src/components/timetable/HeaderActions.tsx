@@ -2,6 +2,7 @@ import {
   AlertTriangle,
   CalendarPlus,
   Check,
+  ChevronDown,
   Columns3,
   Copy,
   Download,
@@ -226,18 +227,32 @@ export function ExportButton({
   onExport: () => void;
   layout: Layout;
 }) {
+  const {
+    state: { timetable, timetableDetailsSections },
+  } = useTimetableState();
   const Icon =
     status === "rendering"
       ? LoaderCircle
       : status === "done"
         ? Check
         : Download;
+  const size = layout === "desktop" ? "sm" : "default";
+  const exportIcs = () => {
+    if (timetable === undefined) return;
+    downloadIcs({
+      name: timetable.name,
+      timetableId: timetable.id,
+      sections: timetableDetailsSections,
+      examTimes: timetable.examTimes,
+    });
+  };
   const button = (
     <Button
       variant="secondary"
-      size={layout === "desktop" ? "sm" : "default"}
+      size={size}
       disabled={status === "rendering"}
       onClick={onExport}
+      className="min-w-0 flex-1 rounded-r-none"
     >
       <span className="grid size-4 shrink-0 place-items-center">
         <Icon
@@ -248,49 +263,47 @@ export function ExportButton({
       PNG
     </Button>
   );
-  if (layout === "phone") return button;
   return (
-    <Tooltip>
-      <TooltipTrigger asChild>{button}</TooltipTrigger>
-      <TooltipContent>
-        <p>Download timetable as image</p>
-      </TooltipContent>
-    </Tooltip>
-  );
-}
-
-export function CalendarExportButton({ layout }: { layout: Layout }) {
-  const {
-    state: { timetable, timetableDetailsSections },
-  } = useTimetableState();
-  if (timetable === undefined) return null;
-  const button = (
-    <Button
-      variant="secondary"
-      size={layout === "desktop" ? "sm" : "default"}
-      onClick={() =>
-        downloadIcs({
-          name: timetable.name,
-          timetableId: timetable.id,
-          sections: timetableDetailsSections,
-          examTimes: timetable.examTimes,
-        })
-      }
-    >
-      <span className="grid size-4 shrink-0 place-items-center">
-        <CalendarPlus aria-hidden="true" className="size-4" />
-      </span>
-      ICS
-    </Button>
-  );
-  if (layout === "phone") return button;
-  return (
-    <Tooltip>
-      <TooltipTrigger asChild>{button}</TooltipTrigger>
-      <TooltipContent>
-        <p>Download for Google Calendar, Apple Calendar or Outlook</p>
-      </TooltipContent>
-    </Tooltip>
+    <div className="flex min-w-0">
+      {layout === "phone" ? (
+        button
+      ) : (
+        <Tooltip>
+          <TooltipTrigger asChild>{button}</TooltipTrigger>
+          <TooltipContent>
+            <p>Download timetable as image</p>
+          </TooltipContent>
+        </Tooltip>
+      )}
+      <DropdownMenu modal={false}>
+        <DropdownMenuTrigger asChild>
+          <Button
+            variant="secondary"
+            size={size}
+            aria-label="More export options"
+            className="-ml-px shrink-0 rounded-l-none px-2 has-[>svg]:px-2"
+          >
+            <ChevronDown aria-hidden="true" className="size-4" />
+          </Button>
+        </DropdownMenuTrigger>
+        <DropdownMenuContent align="end">
+          <DropdownMenuItem
+            disabled={status === "rendering"}
+            onSelect={onExport}
+          >
+            <Download />
+            Image (PNG)
+          </DropdownMenuItem>
+          <DropdownMenuItem
+            disabled={timetable === undefined}
+            onSelect={exportIcs}
+          >
+            <CalendarPlus />
+            Calendar (.ics)
+          </DropdownMenuItem>
+        </DropdownMenuContent>
+      </DropdownMenu>
+    </div>
   );
 }
 

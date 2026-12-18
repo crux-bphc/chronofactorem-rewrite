@@ -3,10 +3,7 @@ import { useMemo } from "react";
 import ReportIssue from "@/components/ReportIssue";
 import TimetableHeader from "@/components/TimetableHeader";
 import { TimetablePageShell } from "@/components/TimetablePageShell";
-import {
-  CalendarExportButton,
-  ExportButton,
-} from "@/components/timetable/HeaderActions";
+import { ExportButton } from "@/components/timetable/HeaderActions";
 import { TimetableDock } from "@/components/timetable/TimetableDock";
 import { TimetablePageSkeleton } from "@/components/timetable/TimetablePageSkeleton";
 import { TimetableSurface } from "@/components/timetable/TimetableSurface";
@@ -55,8 +52,7 @@ function ViewTimetable() {
           <TimetableDock
             dayCount={dayCount}
             actions={
-              <div className="flex min-w-0 flex-1 gap-2 *:flex-1 *:px-3">
-                <CalendarExportButton layout="phone" />
+              <div className="flex min-w-0 flex-[.6] *:flex-1">
                 <ExportButton
                   status={status}
                   onExport={exportPng}

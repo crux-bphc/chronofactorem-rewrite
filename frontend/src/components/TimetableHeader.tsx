@@ -1,7 +1,6 @@
 import { Fragment } from "react";
 import TimetableStatusChip from "@/components/TimetableStatusChip";
 import {
-  CalendarExportButton,
   CopyButton,
   ExportButton,
   MoreMenu,
@@ -117,7 +116,6 @@ const TimetableHeader = ({
           <>
             <OrientationToggle />
             <CopyButton />
-            <CalendarExportButton layout="desktop" />
             {onExport && (
               <ExportButton
                 status={exportStatus}
