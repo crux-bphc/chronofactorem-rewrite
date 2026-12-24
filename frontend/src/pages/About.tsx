@@ -26,6 +26,10 @@ const REWRITE_TEAM = [
   "Namit Bhutani",
   "Chaitanya Keyal",
   "Samir Khairati",
+  "Zeeshan Valappil",
+  "Archisman Das",
+  "Lohith Dhanalakshmi Saravanan",
+  "Reva Balaji",
 ];
 
 const linkClass =
