@@ -1,22 +1,28 @@
 {
   "A1": {
     "1-1": [
-      "BIO U101",
-      "CS U111",
       "MATH U101",
-      "PHY U110",
+      "MATH U113",
       "PHY U101",
-      "BITS U103",
-      "MGTS U102"
+      "PHY U110",
+      "BIO U101",
+      "CHEM U101",
+      "CHEM U110",
+      "BITS U104",
+      "SW E101",
+      "SW E112",
+      "SW E114"
     ],
     "1-2": [
+      "CS U111",
+      "BITS U103",
+      "MGTS U102",
       "MATH U102",
       "EEE U111",
-      "BITS U104",
-      "MATH U113",
       "CHE U141",
-      "CHEM U101",
-      "CHEM U110"
+      "SW E102",
+      "SW E103",
+      "SW E111"
     ],
     "2-1": ["CHE U211", "CHE U212", "CHE U213", "BITS U225"],
     "2-2": [
@@ -31,22 +37,28 @@
   },
   "A5": {
     "1-1": [
-      "BIO U101",
-      "CS U111",
       "MATH/MATH U101/U110",
-      "PHY U110",
       "PHY/PHY U101/U102",
+      "PHY U110",
       "BITS U103",
-      "MGTS U102"
-    ],
-    "1-2": [
-      "MATH/MATH U102/U112",
-      "BITS U104",
-      "MATH/MATH U113/U114",
+      "BIO U101",
       "CHEM/CHEM U101/U102",
       "CHEM U110",
+      "BITS U104",
+      "SW E101",
+      "SW E112",
+      "SW E114"
+    ],
+    "1-2": [
+      "CS U111",
+      "MGTS U102",
+      "MATH/MATH U102/U112",
+      "MATH/MATH U113/U114",
       "PHA U214",
-      "PHA U216"
+      "PHA U216",
+      "SW E102",
+      "SW E103",
+      "SW E111"
     ],
     "2-1": ["PHA U201", "BITS U219", "PHA U217", "PHA U241"],
     "2-2": ["PHA U215", "PHA U244", "PHA U312", "BITS U225"],
@@ -55,22 +67,28 @@
   },
   "A2": {
     "1-1": [
-      "BIO U101",
-      "CS U111",
       "MATH U101",
-      "PHY U110",
+      "MATH U113",
       "PHY U101",
-      "BITS U103",
-      "MGTS U102"
+      "PHY U110",
+      "BIO U101",
+      "CHEM U101",
+      "CHEM U110",
+      "BITS U104",
+      "SW E101",
+      "SW E112",
+      "SW E114"
     ],
     "1-2": [
+      "CS U111",
+      "BITS U103",
+      "MGTS U102",
       "MATH U102",
       "EEE U111",
-      "BITS U104",
-      "MATH U113",
       "CE U141",
-      "CHEM U101",
-      "CHEM U110"
+      "SW E102",
+      "SW E103",
+      "SW E111"
     ],
     "2-1": ["CE U211", "CE U231", "CE U212", "CE U213"],
     "2-2": ["EF/MGTS U211/U211", "CE U241", "CE U244", "BITS U225"],
@@ -79,22 +97,27 @@
   },
   "A3": {
     "1-1": [
-      "BIO U101",
-      "CS U111",
       "MATH U101",
-      "PHY U110",
-      "PHY U101",
+      "MATH U113",
+      "CS U111",
+      "EEE U111",
       "BITS U103",
-      "MGTS U102"
+      "MGTS U102",
+      "SW E101",
+      "SW E102",
+      "SW E103"
     ],
     "1-2": [
+      "BIO U101",
+      "PHY U110",
+      "PHY U101",
       "MATH U102",
-      "EEE U111",
       "BITS U104",
-      "MATH U113",
       "EEE U141",
       "CHEM U101",
-      "CHEM U110"
+      "CHEM U110",
+      "SW E111",
+      "SW E112"
     ],
     "2-1": ["EEE U211", "EEE U212", "EEE U213", "EEE U214"],
     "2-2": [
@@ -109,22 +132,27 @@
   },
   "A8": {
     "1-1": [
-      "BIO U101",
-      "CS U111",
       "MATH U101",
-      "PHY U110",
-      "PHY U101",
+      "MATH U113",
+      "CS U111",
+      "EEE U111",
       "BITS U103",
-      "MGTS U102"
+      "MGTS U102",
+      "SW E101",
+      "SW E102",
+      "SW E103"
     ],
     "1-2": [
+      "BIO U101",
+      "PHY U110",
+      "PHY U101",
       "MATH U102",
-      "EEE U111",
       "BITS U104",
-      "MATH U113",
       "EEE U141",
       "CHEM U101",
-      "CHEM U110"
+      "CHEM U110",
+      "SW E111",
+      "SW E112"
     ],
     "2-1": ["EEE U211", "EEE U213", "EEE U214", "EEE U215"],
     "2-2": [
@@ -139,22 +167,27 @@
   },
   "AA": {
     "1-1": [
-      "BIO U101",
-      "CS U111",
       "MATH U101",
-      "PHY U110",
-      "PHY U101",
+      "MATH U113",
+      "CS U111",
+      "EEE U111",
       "BITS U103",
-      "MGTS U102"
+      "MGTS U102",
+      "SW E101",
+      "SW E102",
+      "SW E103"
     ],
     "1-2": [
+      "BIO U101",
+      "PHY U110",
+      "PHY U101",
       "MATH U102",
-      "EEE U111",
       "BITS U104",
-      "MATH U113",
       "EEE U141",
       "CHEM U101",
-      "CHEM U110"
+      "CHEM U110",
+      "SW E111",
+      "SW E112"
     ],
     "2-1": ["EEE U211", "EEE U212", "EEE U213", "EEE U214"],
     "2-2": [
@@ -169,22 +202,27 @@
   },
   "A7": {
     "1-1": [
-      "BIO U101",
-      "CS U111",
       "MATH U101",
-      "PHY U110",
-      "PHY U101",
+      "MATH U113",
+      "CS U111",
+      "EEE U111",
       "BITS U103",
-      "MGTS U102"
+      "MGTS U102",
+      "SW E101",
+      "SW E102",
+      "SW E103"
     ],
     "1-2": [
+      "BIO U101",
+      "PHY U110",
+      "PHY U101",
       "MATH U102",
-      "EEE U111",
       "BITS U104",
-      "MATH U113",
       "CS U141",
       "CHEM U101",
-      "CHEM U110"
+      "CHEM U110",
+      "SW E111",
+      "SW E112"
     ],
     "2-1": ["CS U211", "CS U212", "EEE U141"],
     "2-2": ["EF/MGTS U211/U211", "CS U241", "CS U242", "CS U243", "BITS U225"],
@@ -193,22 +231,27 @@
   },
   "AD": {
     "1-1": [
-      "BIO U101",
-      "CS U111",
       "MATH U101",
-      "PHY U110",
-      "PHY U101",
+      "MATH U113",
+      "CS U111",
+      "EEE U111",
       "BITS U103",
-      "MGTS U102"
+      "MGTS U102",
+      "SW E101",
+      "SW E102",
+      "SW E103"
     ],
     "1-2": [
+      "BIO U101",
+      "PHY U110",
+      "PHY U101",
       "MATH U102",
-      "EEE U111",
       "BITS U104",
-      "MATH U113",
       "MATH U141",
       "CHEM U101",
-      "CHEM U110"
+      "CHEM U110",
+      "SW E111",
+      "SW E112"
     ],
     "2-1": ["MATH U214", "MATH U218", "MATH U219", "CS U211"],
     "2-2": [
@@ -223,22 +266,28 @@
   },
   "A4": {
     "1-1": [
-      "BIO U101",
-      "CS U111",
       "MATH U101",
-      "PHY U110",
+      "MATH U113",
       "PHY U101",
-      "BITS U103",
-      "MGTS U102"
+      "PHY U110",
+      "BIO U101",
+      "CHEM U101",
+      "CHEM U110",
+      "BITS U104",
+      "SW E101",
+      "SW E112",
+      "SW E114"
     ],
     "1-2": [
+      "CS U111",
+      "BITS U103",
+      "MGTS U102",
       "MATH U102",
       "EEE U111",
-      "BITS U104",
-      "MATH U113",
       "ME U141",
-      "CHEM U101",
-      "CHEM U110"
+      "SW E102",
+      "SW E103",
+      "SW E111"
     ],
     "2-1": ["ME U211", "ME U212", "ME U213"],
     "2-2": ["EF/MGTS U211/U211", "ME U219", "ME U241", "ME U242", "BITS U225"],
@@ -247,22 +296,28 @@
   },
   "B1": {
     "1-1": [
-      "BIO U101",
-      "CS U111",
       "MATH/MATH U101/U110",
-      "PHY U110",
       "PHY/PHY U101/U102",
+      "PHY U110",
       "BITS U103",
-      "MGTS U102"
+      "BIO U101",
+      "CHEM/CHEM U101/U102",
+      "CHEM U110",
+      "BITS U104",
+      "SW E101",
+      "SW E112",
+      "SW E114"
     ],
     "1-2": [
+      "CS U111",
+      "MGTS U102",
       "MATH/MATH U102/U112",
       "EEE U111",
-      "BITS U104",
       "MATH/MATH U113/U114",
       "BIO U141",
-      "CHEM/CHEM U101/U102",
-      "CHEM U110"
+      "SW E102",
+      "SW E103",
+      "SW E111"
     ],
     "2-1": ["BIO U211", "BIO U212", "BIO U213", "BIO U215"],
     "2-2": [
@@ -277,22 +332,28 @@
   },
   "B5": {
     "1-1": [
-      "BIO U101",
-      "CS U111",
       "MATH U101",
-      "PHY U110",
+      "MATH U113",
       "PHY U101",
-      "BITS U103",
-      "MGTS U102"
+      "PHY U110",
+      "BIO U101",
+      "CHEM U101",
+      "CHEM U110",
+      "BITS U104",
+      "SW E101",
+      "SW E112",
+      "SW E114"
     ],
     "1-2": [
+      "CS U111",
+      "BITS U103",
+      "MGTS U102",
       "MATH U102",
       "EEE U111",
-      "BITS U104",
-      "MATH U113",
       "PHY U141",
-      "CHEM U101",
-      "CHEM U110"
+      "SW E102",
+      "SW E103",
+      "SW E111"
     ],
     "2-1": ["PHY U212", "PHY U213", "PHY U211", "PHY U214"],
     "2-2": [
@@ -308,22 +369,28 @@
   },
   "B2": {
     "1-1": [
-      "BIO U101",
-      "CS U111",
       "MATH U101",
-      "PHY U110",
+      "MATH U113",
       "PHY U101",
-      "BITS U103",
-      "MGTS U102"
+      "PHY U110",
+      "BIO U101",
+      "CHEM U101",
+      "CHEM U110",
+      "BITS U104",
+      "SW E101",
+      "SW E112",
+      "SW E114"
     ],
     "1-2": [
+      "CS U111",
+      "BITS U103",
+      "MGTS U102",
       "MATH U102",
       "EEE U111",
-      "BITS U104",
-      "MATH U113",
       "CHEM U141",
-      "CHEM U101",
-      "CHEM U110"
+      "SW E102",
+      "SW E103",
+      "SW E111"
     ],
     "2-1": ["CHEM U211", "CHEM U212", "CHEM U213", "CHEM U214"],
     "2-2": ["EF/MGTS U211/U211", "CHEM U241", "CHEM U243", "BITS U225"],
@@ -332,22 +399,28 @@
   },
   "B4": {
     "1-1": [
-      "BIO U101",
-      "CS U111",
       "MATH U101",
-      "PHY U110",
-      "PHY U101",
-      "BITS U103",
-      "MGTS U102"
-    ],
-    "1-2": [
-      "MATH U102",
-      "EEE U111",
-      "BITS U104",
       "MATH U113",
+      "PHY U101",
+      "PHY U110",
+      "BIO U101",
       "CHEM U101",
       "CHEM U110",
-      "MATH U140"
+      "BITS U104",
+      "SW E101",
+      "SW E112",
+      "SW E114"
+    ],
+    "1-2": [
+      "CS U111",
+      "BITS U103",
+      "MGTS U102",
+      "MATH U102",
+      "EEE U111",
+      "MATH U140",
+      "SW E102",
+      "SW E103",
+      "SW E111"
     ],
     "2-1": ["MATH U211", "MATH U214", "MATH U215", "MATH U217"],
     "2-2": [
@@ -362,22 +435,28 @@
   },
   "B3": {
     "1-1": [
-      "BIO U101",
-      "CS U111",
       "MATH U101",
-      "PHY U110",
-      "PHY U101",
-      "BITS U103",
-      "MGTS U102"
-    ],
-    "1-2": [
-      "MATH U102",
-      "EEE U111",
-      "BITS U104",
       "MATH U113",
+      "PHY U101",
+      "PHY U110",
+      "BIO U101",
       "CHEM U101",
       "CHEM U110",
-      "EF U211"
+      "BITS U104",
+      "SW E101",
+      "SW E112",
+      "SW E114"
+    ],
+    "1-2": [
+      "CS U111",
+      "BITS U103",
+      "MGTS U102",
+      "MATH U102",
+      "EEE U111",
+      "EF U211",
+      "SW E102",
+      "SW E103",
+      "SW E111"
     ],
     "2-1": ["EF U210", "EF U213", "EF U216", "EF U212"],
     "2-2": ["MGTS U211", "EF U240", "EF U242", "EF U245", "BITS U225"],
@@ -386,22 +465,28 @@
   },
   "B7": {
     "1-1": [
-      "BIO U101",
-      "CS U111",
       "MATH U101",
-      "PHY U110",
-      "PHY U101",
-      "BITS U103",
-      "MGTS U102"
-    ],
-    "1-2": [
-      "MATH U102",
-      "EEE U111",
-      "BITS U104",
       "MATH U113",
+      "PHY U101",
+      "PHY U110",
+      "BIO U101",
       "CHEM U101",
       "CHEM U110",
-      "PHY U140"
+      "BITS U104",
+      "SW E101",
+      "SW E112",
+      "SW E114"
+    ],
+    "1-2": [
+      "CS U111",
+      "BITS U103",
+      "MGTS U102",
+      "MATH U102",
+      "EEE U111",
+      "PHY U140",
+      "SW E102",
+      "SW E103",
+      "SW E111"
     ],
     "2-1": ["CHEM U202", "EEE U214", "CHE U211", "CHE U301"],
     "2-2": ["EF/MGTS U211/U211", "PHY U240", "CHEM U239", "BITS U225"],
@@ -410,22 +495,28 @@
   },
   "AJ": {
     "1-1": [
-      "BIO U101",
-      "CS U111",
-      "MATH U101",
+      "MATH/MATH U101/U110",
+      "PHY/PHY U101/U102",
       "PHY U110",
-      "PHY U101",
       "BITS U103",
-      "MGTS U102"
+      "BIO U101",
+      "CHEM/CHEM U101/U102",
+      "CHEM U110",
+      "BITS U104",
+      "SW E101",
+      "SW E112",
+      "SW E114"
     ],
     "1-2": [
-      "MATH U102",
+      "CS U111",
+      "MGTS U102",
+      "MATH/MATH U102/U112",
       "EEE U111",
-      "BITS U104",
-      "MATH U113",
-      "CHEM U101",
-      "CHEM U110",
-      "CHE U140"
+      "MATH/MATH U113/U114",
+      "CHE U140",
+      "SW E102",
+      "SW E103",
+      "SW E111"
     ],
     "2-1": ["CHE U201", "CHE U202", "CE U201", "CHE U206"],
     "2-2": [
